@@ -3003,6 +3003,9 @@ body.menu-open .nav-scrim {
 
 .waitlist-submit {
   flex: 0 0 auto;
+  justify-content: center;
+  padding: 14px 24px;
+  border-radius: 12px;
   white-space: nowrap;
 }
 
@@ -3054,6 +3057,10 @@ body.menu-open .nav-scrim {
 @media (max-width: 520px) {
   .waitlist-form {
     flex-direction: column;
+  }
+
+  .waitlist-input {
+    flex: 0 0 auto;
   }
 
   .waitlist-submit {
